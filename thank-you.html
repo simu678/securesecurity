@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Successful | Secure Security</title>
+  <meta name="description" content="Payment successful. Get your Zoom class joining instructions from Secure Security." />
+  <style>
+    :root {
+      --bg-1: #030915;
+      --bg-2: #052241;
+      --ok: #00f5d4;
+      --txt: #e9f7ff;
+      --soft: #a8bfd4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--txt);
+      background:
+        radial-gradient(circle at 15% 20%, rgba(0, 245, 212, 0.15), transparent 35%),
+        linear-gradient(145deg, var(--bg-1), var(--bg-2));
+      padding: 20px;
+    }
+
+    .box {
+      width: min(640px, 100%);
+      border: 1px solid rgba(0, 245, 212, 0.25);
+      background: rgba(5, 22, 41, 0.78);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.32);
+    }
+
+    h1 {
+      color: var(--ok);
+      font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    p { color: var(--soft); margin-bottom: 14px; font-size: 17px; }
+
+    .steps {
+      margin-top: 10px;
+      border: 1px solid rgba(0, 187, 249, 0.28);
+      border-radius: 12px;
+      padding: 14px;
+      background: rgba(0, 187, 249, 0.08);
+    }
+
+    .steps li { margin-left: 18px; margin-bottom: 8px; }
+
+    .cta-row {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-wa {
+      background: linear-gradient(90deg, #25d366, #5ff095);
+      color: #042013;
+    }
+
+    .btn-home {
+      border: 1px solid rgba(0, 245, 212, 0.35);
+      color: #d8f8ff;
+      background: rgba(0, 245, 212, 0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Payment Successful</h1>
+    <p>Thank you for enrolling in the Secure Security live class. Your seat is reserved.</p>
+
+    <div class="steps">
+      <ol>
+        <li>Payment screenshot ready rakhein.</li>
+        <li>WhatsApp support par message karein: Name + Payment screenshot.</li>
+        <li>Aapko Zoom joining link aur class timing share kar di jayegi.</li>
+      </ol>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/919999999999" target="_blank" rel="noopener">Send Screenshot on WhatsApp</a>
+      <a class="btn btn-home" href="secure-security-landing.html">Back to Website</a>
+    </div>
+  </div>
+
+  <script>
+    if (window.gtag) {
+      window.gtag("event", "purchase", { value: 49.0, currency: "INR" });
+    }
+    if (window.fbq) {
+      window.fbq("track", "Purchase", { value: 49, currency: "INR" });
+    }
+  </script>
+</body>
+</html>
